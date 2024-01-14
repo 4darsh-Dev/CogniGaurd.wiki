@@ -24,9 +24,39 @@ CogniGuard is a powerful web extension designed to empower users by identifying 
 ## 2. Getting Started
 ### Installation
 To get started with CogniGuard, follow the installation instructions for your preferred web browser (Chrome, Firefox, Safari).
+## Project Setup Locally 🚀
 
-### Prerequisites
-Ensure you have Python, Django, and necessary dependencies installed for the backend. Familiarize yourself with the BERT model for natural language processing.
+### Setting up Django API
+
+1. clone the git repository locally.
+```git clone https://github.com/4darsh-Dev/CogniGaurd.git```
+2. Install python and setup virtual envionment
+``` pip install virtualenv ```
+``` virtualenv myenv ```
+### Activating virtual environment named as myenv
+### 1. In Windows 🪟
+``` .\myenv\Scripts\activate  ```
+### 2. In Linux/Mac 🐧
+``` source myenv/bin/activate```
+
+3. Installing required modules and libraries
+``` pip install -r requirements.txt ```
+
+4. Running Django Development Server
+``` python manage.py makemigrations ```
+``` python manage.py migrate ```
+``` python manage.py runserver ```
+-- Server will be started at localhost (example: http://127.0.0.1:8000/)
+
+### Setting up CogniGuard Web Extension
+
+1. Open Google Chrome Browser and visit url
+``` chrome://extensions/ ```
+2. Turn on Developer Mode.
+3. Click on load unpacked at then select the cogniguard-web folder with manifest.json
+4. Click on extension icon and you will find the CogniGuard.
+
+
 
 ## 3. Usage
 CogniGuard seamlessly integrates with your web browser, actively analyzing websites in real-time. Users receive warnings and alerts when dark patterns such as price manipulation or fake urgency are detected. The transparency score for each website is also displayed, providing users with valuable insights into the platform's trustworthiness.
